@@ -41,7 +41,7 @@
     "lint:fix": "eslint src --fix",
     "format": "prettier --write src/**/*.ts",
     "format:check": "prettier --check src/**/*.ts",
-    "prepare": "husky",
+    "prepare": "npm run build && (husky || true)",
     "dev": "vite",
     "dev:web": "vite --config vite.config.ts"
   },
